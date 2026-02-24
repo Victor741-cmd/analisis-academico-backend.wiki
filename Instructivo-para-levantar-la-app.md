@@ -2,8 +2,8 @@
 # **Frontend**
 Desde la carpeta frontend ejecutar el comando, desde acá: 
 * C:\Users\Desktop\ProyectoU\analisis-academico-frontend\analisis-academico-frontend-main>
-* npm install
-* npm run dev
+1. * npm install
+1. * npm run dev
 
 # **Backend**:
 Desde la carpeta analisis-academico ejecutar los comandos:
