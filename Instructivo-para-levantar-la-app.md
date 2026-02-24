@@ -1,11 +1,11 @@
 
-Frontend
-desde la carpeta frontend ejecutar el comando, desde acá
-C:\Users\Desktop\ProyectoU\analisis-academico-frontend\analisis-academico-frontend-main>
+# **Frontend**
+desde la carpeta frontend ejecutar el comando, desde acá: 
+* C:\Users\Desktop\ProyectoU\analisis-academico-frontend\analisis-academico-frontend-main>
 npm install
 npm run dev
 
-Backend:
+# **Backend**:
 desde la carpeta analisis-academico ejecutar los comandos:
 Primero
 C:\Users\Desktop\ProyectoU\analisis-academico\analisis-academico-backend-main\analitica\.venv
